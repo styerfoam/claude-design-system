@@ -29,6 +29,32 @@ const brandSwatches = [
   { label: "brand-900", className: "bg-brand-900" },
 ];
 
+const accentSwatches = [
+  { label: "accent-50", className: "bg-accent-50" },
+  { label: "accent-100", className: "bg-accent-100" },
+  { label: "accent-200", className: "bg-accent-200" },
+  { label: "accent-300", className: "bg-accent-300" },
+  { label: "accent-400", className: "bg-accent-400" },
+  { label: "accent-500", className: "bg-accent-500" },
+  { label: "accent-600", className: "bg-accent-600" },
+  { label: "accent-700", className: "bg-accent-700" },
+  { label: "accent-800", className: "bg-accent-800" },
+  { label: "accent-900", className: "bg-accent-900" },
+];
+
+const highlightSwatches = [
+  { label: "highlight-50", className: "bg-highlight-50" },
+  { label: "highlight-100", className: "bg-highlight-100" },
+  { label: "highlight-200", className: "bg-highlight-200" },
+  { label: "highlight-300", className: "bg-highlight-300" },
+  { label: "highlight-400", className: "bg-highlight-400" },
+  { label: "highlight-500", className: "bg-highlight-500" },
+  { label: "highlight-600", className: "bg-highlight-600" },
+  { label: "highlight-700", className: "bg-highlight-700" },
+  { label: "highlight-800", className: "bg-highlight-800" },
+  { label: "highlight-900", className: "bg-highlight-900" },
+];
+
 const neutralSwatches = [
   { label: "neutral-0", className: "bg-neutral-0" },
   { label: "neutral-50", className: "bg-neutral-50" },
@@ -58,6 +84,26 @@ export const Brand: Story = {
   render: () => (
     <div className="flex flex-wrap gap-3">
       {brandSwatches.map((s) => (
+        <Swatch key={s.label} {...s} />
+      ))}
+    </div>
+  ),
+};
+
+export const Accent: Story = {
+  render: () => (
+    <div className="flex flex-wrap gap-3">
+      {accentSwatches.map((s) => (
+        <Swatch key={s.label} {...s} />
+      ))}
+    </div>
+  ),
+};
+
+export const Highlight: Story = {
+  render: () => (
+    <div className="flex flex-wrap gap-3">
+      {highlightSwatches.map((s) => (
         <Swatch key={s.label} {...s} />
       ))}
     </div>

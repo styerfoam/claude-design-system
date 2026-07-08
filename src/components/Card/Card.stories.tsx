@@ -18,3 +18,21 @@ export const Default: Story = {
     </Card>
   ),
 };
+
+export const Accent: Story = {
+  render: () => (
+    <Card accent className="max-w-sm">
+      <CardTitle>Featured</CardTitle>
+      <CardDescription>A card with a gradient accent stripe on top.</CardDescription>
+    </Card>
+  ),
+};
+
+export const Interactive: Story = {
+  render: () => (
+    <Card interactive accent className="max-w-sm">
+      <CardTitle>Clickable card</CardTitle>
+      <CardDescription>Hover to see the lift and glow effect.</CardDescription>
+    </Card>
+  ),
+};

@@ -8,7 +8,7 @@ const meta = {
   argTypes: {
     variant: {
       control: "select",
-      options: ["primary", "secondary", "outline", "ghost", "danger"],
+      options: ["primary", "accent", "secondary", "outline", "ghost", "danger"],
     },
     size: {
       control: "select",
@@ -22,6 +22,10 @@ type Story = StoryObj<typeof meta>;
 
 export const Primary: Story = {
   args: { variant: "primary", children: "Button" },
+};
+
+export const Accent: Story = {
+  args: { variant: "accent", children: "Button" },
 };
 
 export const Secondary: Story = {
@@ -48,6 +52,7 @@ export const AllVariants: Story = {
   render: () => (
     <div className="flex flex-wrap gap-3">
       <Button variant="primary">Primary</Button>
+      <Button variant="accent">Accent</Button>
       <Button variant="secondary">Secondary</Button>
       <Button variant="outline">Outline</Button>
       <Button variant="ghost">Ghost</Button>
