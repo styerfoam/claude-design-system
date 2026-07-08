@@ -1,0 +1,12 @@
+{
+  "projectId": "b19e9846-ccb4-4fc7-a6c5-bbf3262fd389",
+  "shape": "storybook",
+  "storybookConfigDir": ".",
+  "storybookStatic": ".design-sync/sb-reference",
+  "pkg": "design-system",
+  "globalName": "DesignSystem",
+  "entry": "./src/components/index.ts",
+  "tsconfig": "./tsconfig.app.json",
+  "buildCmd": "npm run build:lib",
+  "readmeHeader": ".design-sync/conventions.md"
+}
